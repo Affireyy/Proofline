@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#00BFFF"/>
+  <g stroke="#FFFFFF" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- the letter A -->
+    <path d="M352 558 L512 238 L672 558 M416 444 H608" stroke-width="70"/>
+    <!-- a proofreading squiggle that ends in a check mark -->
+    <path d="M250 710 q42 -48 84 0 t84 0 t84 0 t84 0 L648 772 L786 634" stroke-width="50"/>
+  </g>
+</svg>

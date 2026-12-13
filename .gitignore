@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+Proofline.app/
+*.dmg
+.DS_Store
